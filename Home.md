@@ -9,3 +9,14 @@ This concept represents a specific batch of surplus food offered by a business f
 
 ### Domain Model Fragment:
 ![DonationListing Diagram]<img width="1296" height="584" alt="image" src="https://github.com/user-attachments/assets/c7940c11-393f-4440-9f8d-cd8d2fca365c" />
+
+# SafetyInformation
+Crucial data attached to every donation to ensure health regulation compliance and safe handling during transport and storage.
+
+### Attributes:
+* **storageInstructions:** Required temperature or environment (e.g., "Keep Refrigerated").
+* **allergenList:** Disclosure of common allergens (e.g., "Contains Nuts", "Gluten-Free").
+* **handlingNotes:** Any specific physical handling requirements (e.g., "Fragile").
+
+### Relationships:
+* Part of a **DonationListing**.
