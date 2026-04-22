@@ -26,8 +26,7 @@ Crucial data attached to every donation to ensure health regulation compliance a
 This concept represents the primary user at a receiving organization (food bank or community pantry) responsible for managing incoming donations and system settings.
 
 ### Attributes:
-* **organization name:** The official name of the charity or food bank.
+* **save plate:** The official name of the charity or food bank.
 * **storage capacity:** A description of available storage (e.g., "Walk-in freezer", "Dry storage only") used to determine if they can accept specific donations.
 
-### Domain Model Fragment:
-*(You can paste an image link here later showing just the Food Bank Coordinator box from your diagram)*
+### Domain Model :
